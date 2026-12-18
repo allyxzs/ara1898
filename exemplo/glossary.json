@@ -1,0 +1,112 @@
+{
+  "entries": [
+    {
+      "en": "ticket",
+      "pt": "passagem",
+      "es": "boleto",
+      "category": "transport"
+    },
+    {
+      "en": "bus station",
+      "pt": "rodoviária",
+      "es": "terminal de autobuses",
+      "category": "transport"
+    },
+    {
+      "en": "one-way",
+      "pt": "só ida",
+      "es": "solo ida",
+      "category": "transport"
+    },
+    {
+      "en": "check-in",
+      "pt": "check-in",
+      "es": "registro",
+      "category": "lodging"
+    },
+    {
+      "en": "single room",
+      "pt": "quarto individual",
+      "es": "habitación individual",
+      "category": "lodging"
+    },
+    {
+      "en": "breakfast included",
+      "pt": "café da manhã incluso",
+      "es": "desayuno incluido",
+      "category": "lodging"
+    },
+    {
+      "en": "bill, please",
+      "pt": "a conta, por favor",
+      "es": "la cuenta, por favor",
+      "category": "food"
+    },
+    {
+      "en": "without spicy",
+      "pt": "sem pimenta",
+      "es": "sin picante",
+      "category": "food"
+    },
+    {
+      "en": "tap water",
+      "pt": "água da torneira",
+      "es": "agua del grifo",
+      "category": "food"
+    },
+    {
+      "en": "straight ahead",
+      "pt": "siga em frente",
+      "es": "siga derecho",
+      "category": "directions"
+    },
+    {
+      "en": "turn left",
+      "pt": "vire à esquerda",
+      "es": "gire a la izquierda",
+      "category": "directions"
+    },
+    {
+      "en": "how far is it?",
+      "pt": "qual a distância?",
+      "es": "¿a qué distancia está?",
+      "category": "directions"
+    },
+    {
+      "en": "exchange rate",
+      "pt": "taxa de câmbio",
+      "es": "tipo de cambio",
+      "category": "money"
+    },
+    {
+      "en": "cash",
+      "pt": "dinheiro vivo",
+      "es": "efectivo",
+      "category": "money"
+    },
+    {
+      "en": "receipt",
+      "pt": "recibo",
+      "es": "recibo",
+      "category": "money"
+    },
+    {
+      "en": "I need help",
+      "pt": "preciso de ajuda",
+      "es": "necesito ayuda",
+      "category": "emergency"
+    },
+    {
+      "en": "pharmacy",
+      "pt": "farmácia",
+      "es": "farmacia",
+      "category": "emergency"
+    },
+    {
+      "en": "lost passport",
+      "pt": "passaporte perdido",
+      "es": "pasaporte perdido",
+      "category": "emergency"
+    }
+  ]
+}
